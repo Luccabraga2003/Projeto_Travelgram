@@ -1,0 +1,1 @@
+Essa foi uma atividade do curso que estou fazendo atualmente de FullStack. O desafio era montar uma página de perfil de uma rede social fictícia chamada "Travelgram". Basicamente o objetivo é reproduzir exatamente o que estava disponível no figma, como palheta de cores, fontes, espaçamentos entre informações, texto e imagens. 
